@@ -10,4 +10,6 @@ fun main(args: Array<String>){
     println("Hello World")
 }
 ```
+4. Finish the Koans:
+   https://kotlinlang.org/docs/tutorials/koans.html
 
